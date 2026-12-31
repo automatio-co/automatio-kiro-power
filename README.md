@@ -21,7 +21,7 @@ git clone https://github.com/automatio-co/automatio-kiro-power
 kiro-cli powers install ./automatio-kiro-power
 ```
 
-Kiro opens a browser window to sign in to Automatio. There you tick the tools Kiro may use and set a daily limit. A free account starts with 1,000 credits and needs no card.
+Then sign in once: Kiro says that `automatio` requires OAuth (in the CLI press Ctrl+Y) and opens Automatio in the browser. There you tick what Kiro may do and set a daily limit. **Research and data** covers search, reading and pictures. **Use my Automatio agent for anything** is needed for handing over a task and is off at first. A free account starts with 1,000 credits and needs no card.
 
 ## Try it
 

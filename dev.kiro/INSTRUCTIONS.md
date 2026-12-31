@@ -11,7 +11,7 @@ This power connects Kiro to [Automatio](https://automatio.ai) through its hosted
 | `web_screenshot` | Returns a link to a picture of a public page, in the size you give |
 | `run_task`, `get_task`, `list_tasks` | Give a longer task to the user's Automatio agent and collect the result |
 
-The user picks the tools when they sign in, so some may be missing. A missing tool is not an error: say which one the task needs and how to add it (sign in again and tick it).
+The user picks the tools when they sign in, so some may be missing. A missing tool is not an error: say which one the task needs and how to add it: sign in again and tick "Research and data" for the web tools, or "Use my Automatio agent for anything" for the task tools.
 
 ## Which skill to use
 
