@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "automatio",
+  "version": "1.0.0",
+  "description": "Search the web, read a public page as text, take a picture of a live page, and hand longer research to the Automatio agent.",
+  "author": {
+    "name": "Automatio",
+    "email": "support@automatio.ai",
+    "url": "https://automatio.ai"
+  },
+  "homepage": "https://automatio.ai",
+  "repository": "https://github.com/automatio-co/automatio-kiro-power",
+  "license": "MIT",
+  "keywords": ["automatio", "web search", "web research", "read url", "changelog", "release notes", "screenshot", "live page"]
+}
